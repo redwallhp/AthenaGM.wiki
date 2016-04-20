@@ -61,7 +61,7 @@ The `objective` field is a brief description of the map that will be displayed t
 
 The most important of these fields is probably `gamemode`, which is how AthenaGM knows what game mode this map is designed for. Athena will broadcast this identifier to installed gamemode plugins, which listen for the one belonging to them, so they can spring into action and orchestrate gameplay when a map requests it. Check with the gamemode plugin in question for the value to use here. (The gamemode plugin may also have additional configuration that a map can invoke.) If a gamemode plugin doesn't respond, Athena will default to a free-for-all until the match timer ends and the map changes.
 
-You'll want to at least set up teams, spawn points and kits next, but that's beyond the scope of this guide. Further information on defining map behavior can be found in the next guide: [Defining Map Behavior and Settings](#).
+You'll want to at least set up teams, spawn points and kits next, but that's beyond the scope of this guide. Further information on defining map behavior can be found in the next guide: [Defining Map Behavior and Settings](https://github.com/redwallhp/AthenaGM/wiki/Defining-Map-Behavior-and-Settings).
 
 
 4. Deploying the Map
