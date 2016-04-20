@@ -1,6 +1,3 @@
-Defining Map Behavior and Settings
-==================================
-
 With your map built and prepared, you need to define its behavior by defining teams, spawn points, kits, etc.. This guide will help explain how each of these systems are configured in the map's `agm.yml` file.
 
 A working knowledge of [YAML](https://en.wikipedia.org/wiki/YAML) will be very beneficial, and you should run your YAML through [a validator](http://www.yamllint.com/) to make sure it doesn't explode.
