@@ -1,6 +1,3 @@
-Mapping Basics
-==============
-
 In AthenaGM, a map consists of a regular Minecraft world that has been cleaned up a little and given a [YAML](https://en.wikipedia.org/wiki/YAML) configuration file that defines metadata and functionality. This  guide will walk you through the process of preparing a map.
 
 ![image](http://i.imgur.com/rDBnG7v.png)
