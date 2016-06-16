@@ -206,7 +206,7 @@ regions:
 | destroy | Whether the player can destroy blocks in this region. Also blocks bucket filling,  explosion block damage. | Boolean |
 | interact | Whether the player is allowed to interact with blocks (buttons, levers doors, etc) or entities. | Boolean |
 | entry | Whether the player is allowed to enter this region. If false, they will be bounced back when they attempt to walk inside. | Boolean |
-| entry | Whether the player is allowed to exit this region. If false, they will be bounced back when they attempt exit the border. | Boolean |
+| exit | Whether the player is allowed to exit this region. If false, they will be bounced back when they attempt exit the border. | Boolean |
 | melt | Whether ice will melt. | Boolean |
 | vine_spread | Whether vines will spread. | Boolean |
 | leaf_decay | Whether leaves will decay. | Boolean |
