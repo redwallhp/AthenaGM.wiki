@@ -216,6 +216,7 @@ regions:
 | exit_hail | A message displayed to the player on region exit. | String value. Accepts formatting codes with the & token. |
 | teleport | On region entry, teleport the player to defined coordinates with accompanying enderman sound effect. | Vector String |
 | velocity | Multiply the player's velocity on entry, applying a vertical boost as well. | Floating point value. e.g. `1.3` |
+| time_lock | Lock players' time of day to a certain time. | Integer [in ticks](http://minecraft.gamepedia.com/Day-night_cycle#24-hour_Minecraft_day), e.g. 18000 |
 
 Note: Region priority is handled top-to-bottom, with later regions' flags taking precedence over earlier ones. So if you had a large region with `build: false` disallowing building, you could make a smaller one physically inside it and set `build: true` to override it...as long as the smaller region is defined lower in the list.
 
