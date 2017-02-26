@@ -8,7 +8,7 @@ This guide will illustrate the basics of developing a game mode plugin for Athen
 
 This guide assumes that you already are familiar with Bukkit plugin development and have already set up a basic skeleton project. Once you have your SpongeKing project created, you'll need to add AthenaGM as a Maven dependency in your pom.xml:
 
-```
+```xml
 <dependencies>
         <dependency>
             <groupId>org.spigotmc</groupId>
@@ -43,7 +43,7 @@ A game mode plugin has two important responsibilities:
 
 Here is an example of a basic plugin class:
 
-```
+```java
 public class SpongeKing extends JavaPlugin {
 
 
@@ -94,7 +94,7 @@ This example class illustrates the use of AthenaGM events and methods, including
 
 Using a regular BlockPlaceEvent, we increment a team's score every time they place a sponge block. At the end of the Match, Athena will declare a winner based on this score.
 
-```
+```java
 public class SpongeListener implements Listener {
 
 
