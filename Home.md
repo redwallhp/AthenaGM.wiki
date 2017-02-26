@@ -9,4 +9,5 @@ Welcome to the AthenaGM wiki!
 
 ## Game Mode Development
 
+* [Introduction to Game Mode Development](https://github.com/redwallhp/AthenaGM/wiki/Introduction-to-Game-Mode-Plugin-Development)
 * [AthenaGM JavaDocs](http://javadoc.rdwl.xyz/athenagm/apidocs/)
